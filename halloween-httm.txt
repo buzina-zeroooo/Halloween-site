@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Série “Halloween” – Cronologia dos Filmes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #f60;
+    }
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+    .movie {
+      margin: 40px 0;
+      padding: 15px;
+      background: #1a1a1a;
+      border-radius: 8px;
+    }
+    .movie h2 {
+      margin: 0 0 10px 0;
+      color: #f60;
+    }
+    .movie img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 10px 0;
+      border-radius: 4px;
+    }
+    .movie p {
+      margin: 5px 0;
+      line-height: 1.4;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #888;
+    }
+    a {
+      color: #66aaff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cronologia dos Filmes “Halloween”</h1>
+    <p>Todos os filmes da franquia, em ordem de lançamento, com breve descrição.</p>
+  </header>
+
+  <div class="container">
+
+    <div class="movie">
+      <h2>Halloween (1978)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Halloween1978Poster.jpg" alt="Pôster Halloween 1978">
+      <p><strong>Diretor:</strong> John Carpenter. Filme original que deu início à saga. :contentReference[oaicite:1]{index=1}</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween II (1981)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/6/6e/Halloween_II_1981_poster.jpg" alt="Pôster Halloween II 1981">
+      <p>Continua os eventos do primeiro filme, no mesmo dia de Halloween. :contentReference[oaicite:2]{index=2}</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween III: Season of the Witch (1982)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Halloween_III_season_of_the_witch_poster.jpg" alt="Pôster Halloween III 1982">
+      <p>Um desvio da trama principal do assassino Michael Myers — não diretamente conectado aos anteriores.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween 4: The Return of Michael Myers (1988)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/f3/Halloween_4_poster.jpg" alt="Pôster Halloween 4 1988">
+      <p>Retorno de Michael Myers. Sequência de Halloween II, ignorando Halloween III.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween 5: The Revenge of Michael Myers (1989)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Halloween_5_poster.jpg" alt="Pôster Halloween 5 1989">
+      <p>Situa-se logo após o quarto filme. Parte da continuidade original “Myers”.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween: The Curse of Michael Myers (1995)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/6/65/Halloween_The_Curse_of_Michael_Myers_poster.jpg" alt="Pôster Halloween Curse 1995">
+      <p>Fechamento da chamada “linha original” de Myers antes dos reboots.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween H20: 20 Years Later (1998)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/72/Halloween_H20_poster.jpg" alt="Pôster Halloween H20 1998">
+      <p>Nova continuidade que ignora os filmes 4-6 e retoma de Halloween II.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween: Resurrection (2002)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/4/4b/Halloween_Resurrection_poster.jpg" alt="Pôster Halloween Resurrection 2002">
+      <p>Continuação direta de H20 na mesma linha de tempo.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween (2007)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/e/e5/Halloween_2007_poster.jpg" alt="Pôster Halloween 2007">
+      <p>Reinício (remake) dirigido por Rob Zombie. Nova versão da origem de Michael.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween II (2009)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Halloween_II_2009_poster.jpg" alt="Pôster Halloween II 2009">
+      <p>Sequência direta do remake de 2007, dentro da continuidade de Rob Zombie.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween (2018)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/5/5f/Halloween_2018_poster.jpg" alt="Pôster Halloween 2018">
+      <p>Nova linha de tempo: ignora todos os filmes após o original de 1978 e retoma 40 anos depois.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween Kills (2021)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/1/17/Halloween_Kills_2021_poster.jpg" alt="Pôster Halloween Kills 2021">
+      <p>Sé­quência direta de Halloween (2018) na nova continuidade.</p>
+    </div>
+
+    <div class="movie">
+      <h2>Halloween Ends (2022)</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Halloween_Ends_2022_poster.jpg" alt="Pôster Halloween Ends 2022">
+      <p>Conclusão da trilogia iniciada em 2018.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Fonte: diversos artigos de cronologia da franquia “Halloween”.</p>
+  </footer>
+</body>
+</html>
